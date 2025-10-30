@@ -1,0 +1,207 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Estilos personalizados para la aplicación */
+.MuiChip-root {
+  border-radius: 16px;
+}
+
+.MuiButton-root {
+  text-transform: none;
+}
+
+.MuiCard-root {
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.MuiCard-root:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Estilos para el stepper */
+.MuiStepper-root {
+  padding: 24px 0;
+}
+
+.MuiStepLabel-label {
+  font-size: 0.875rem;
+}
+
+/* Estilos para tablas */
+.MuiTable-root {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.MuiTableHead-root {
+  background-color: #f5f5f5;
+}
+
+/* Estilos para diálogos */
+.MuiDialog-paper {
+  border-radius: 12px;
+}
+
+/* Estilos para alertas */
+.MuiAlert-root {
+  border-radius: 8px;
+}
+
+/* Estilos para chips de estado */
+.MuiChip-colorSuccess {
+  background-color: #4caf50;
+  color: white;
+}
+
+.MuiChip-colorWarning {
+  background-color: #ff9800;
+  color: white;
+}
+
+.MuiChip-colorError {
+  background-color: #f44336;
+  color: white;
+}
+
+.MuiChip-colorInfo {
+  background-color: #2196f3;
+  color: white;
+}
+
+/* Estilos para el navbar */
+.MuiAppBar-root {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Estilos para el drawer móvil */
+.MuiDrawer-paper {
+  border-radius: 0 12px 12px 0;
+}
+
+/* Estilos para los formularios */
+.MuiTextField-root {
+  margin-bottom: 16px;
+}
+
+.MuiFormControl-root {
+  margin-bottom: 16px;
+}
+
+/* Estilos para los botones de acción */
+.MuiButton-contained {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.MuiButton-contained:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Estilos para las tarjetas de evaluación */
+.evaluation-card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.evaluation-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Estilos para el progreso lineal */
+.MuiLinearProgress-root {
+  border-radius: 4px;
+}
+
+/* Estilos para los tabs */
+.MuiTabs-root {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.MuiTab-root {
+  text-transform: none;
+  font-weight: 500;
+}
+
+/* Estilos para los menús */
+.MuiMenu-paper {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Estilos para los tooltips */
+.MuiTooltip-tooltip {
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+/* Estilos para los snackbars/toasts */
+.Toastify__toast {
+  border-radius: 8px;
+}
+
+.Toastify__toast--success {
+  background-color: #4caf50;
+}
+
+.Toastify__toast--error {
+  background-color: #f44336;
+}
+
+.Toastify__toast--warning {
+  background-color: #ff9800;
+}
+
+.Toastify__toast--info {
+  background-color: #2196f3;
+}
+
+/* Estilos responsivos */
+@media (max-width: 600px) {
+  .MuiContainer-root {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  
+  .MuiCard-root {
+    margin-bottom: 16px;
+  }
+  
+  .MuiTypography-h4 {
+    font-size: 1.75rem;
+  }
+  
+  .MuiTypography-h5 {
+    font-size: 1.5rem;
+  }
+  
+  .MuiTypography-h6 {
+    font-size: 1.25rem;
+  }
+}
+
+/* Estilos para el modo oscuro (si se implementa en el futuro) */
+@media (prefers-color-scheme: dark) {
+  .MuiPaper-root {
+    background-color: #1e1e1e;
+    color: #ffffff;
+  }
+}
+
+
